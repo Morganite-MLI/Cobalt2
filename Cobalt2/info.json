@@ -1,0 +1,19 @@
+{
+  "name": "Cobalt2",
+  "version": "2.0.0",
+  "factorio_version": "2.0",
+  "title": "Cobalt",
+  "author": "Timeken, cackling fiend",
+  "homepage": "https://discord.gg/ufvFUJtVwk",
+  "dependencies": [
+    "base >= 2.0.0",
+    "? 248k-Redux",
+    "? bobassembly",
+    "? bzfoundry",
+    "? Chromium2",
+    "? Krastorio2",
+    "? space-exploration",
+    "? Tantalite2"
+  ],
+  "description": "Cobalt is a mod adding the element Cobalt.\n\nThis mod is inspired by Brevven's BZ mods. \n\n Most if not all art is placeholder."
+}

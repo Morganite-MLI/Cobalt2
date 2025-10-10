@@ -1,2 +1,5 @@
-# Cobalt2
+# Cobalt
 
+Updated for Factorio 2.0.
+
+Original mod: https://mods.factorio.com/mod/Cobalt
