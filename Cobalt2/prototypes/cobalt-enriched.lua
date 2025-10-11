@@ -76,7 +76,7 @@ data:extend(
 			{
 				icon = data.raw.item["cobaltite-ore"].icon,
 				icon_size =	data.raw.item["cobaltite-ore"].icon_size,
-				scale = 0.20 * (data.raw.fluid["kr-dirty-water"].icon_size/data.raw.item["cobaltite-ore"].icon_size),
+				scale = 0.20,
 				shift = {0, 4}
 			}
 		},
