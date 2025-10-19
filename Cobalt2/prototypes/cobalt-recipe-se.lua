@@ -49,7 +49,7 @@ if mods["space-exploration"] then
     },
     energy_required = 45,
     ingredients = {
-      {name = mods["Krastorio2"] and "enriched-cobalt" or "cobaltite-ore", amount = 24},
+      {type = "item", name = mods["Krastorio2"] and "enriched-cobalt" or "cobaltite-ore", amount = 24},
       {type = "fluid", name = "se-pyroflux", amount = 10},
     },
     enabled = false,
