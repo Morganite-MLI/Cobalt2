@@ -9,7 +9,7 @@ data:extend({{
 })
 
 local founding_category = "crafting"
-if mods["bzfoundry"] then
+if mods["bzfoundry2"] then
   founding_category = "founding"
 end
 

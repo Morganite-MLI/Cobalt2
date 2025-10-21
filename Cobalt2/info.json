@@ -9,7 +9,7 @@
     "base >= 2.0.0",
     "? 248k-Redux",
     "? bobassembly",
-    "? bzfoundry",
+    "? bzfoundry2",
     "? Chromium2",
     "? Krastorio2",
     "? space-exploration",
