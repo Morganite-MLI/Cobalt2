@@ -40,7 +40,7 @@ if mods["bobassembly"] then
 end
 
 if mods["248k-Redux"] then
-    util.replace_ingredient("el_lithium_battery_recipe", "iron-plate", "cobalt-plate", 4)
+    util.replace_ingredient("el_lithium_battery", "iron-plate", "cobalt-plate", 4)
 end
 
 if mods["Krastorio2"] then
