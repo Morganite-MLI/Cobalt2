@@ -1,4 +1,4 @@
-local util = require("__bzlib__/data-util")
+local util = require("data-util")
 
 -- Main vanilla changes
 util.set_main_product("copper-plate", "copper-plate")
