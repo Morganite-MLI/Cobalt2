@@ -1,4 +1,17 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.1
+Date: 16.03.2026
+  Bug Fixes:
+    - bzlib fixes
+    - SE: Fix scrap recycling
+---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 11.03.2026
+  Changes:
+    - Switch to bzlib - Please install the new dependency
+  Bug Fixes:
+    - 248k: Fixes for 0.1.35 breaking changes (thanks Morganite)
+---------------------------------------------------------------------------------------------------
 Version: 2.0.4
 Date: 01.11.2025
   Bug Fixes:
