@@ -1,14 +1,14 @@
 {
   "name": "Cobalt2",
-  "version": "2.1.2",
-  "factorio_version": "2.0",
+  "version": "3.1.1",
+  "factorio_version": "2.1",
   "title": "Cobalt",
   "description": "Cobalt is a mod adding the element Cobalt.\n\nThis mod is inspired by Brevven's BZ mods.",
-  "author": "Timeken, cackling fiend",
+  "author": "Timeken, cackling fiend, Morganite",
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
     "base >= 2.0.0",
-    "bzlib",
+    "bzlib >= 2.1.2",
     "? 248k-Redux >= 0.1.35",
     "? bobassembly",
     "? bzfoundry2",

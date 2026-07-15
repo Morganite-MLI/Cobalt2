@@ -1,7 +1,16 @@
+Version: 3.1.1
+Date: 15.07.2026
+  Compatibility:
+    - Updated for 2.1
+  Info:
+    - Fix changelog formatting
+  Bug Fixes:
+    - Fix error when using Cobalt, Space Exploration, and not Chromium.
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.2
 Date: 24.05.2026
-  Thanks to Morganite for all the fixes
+  Info:
+    - Thanks to Morganite for all the fixes
   Bug Fixes:
     - Convert matter recipes to use bzlib and move to data stage
     - Fix results of matter liberation recipe

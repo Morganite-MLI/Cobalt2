@@ -41,7 +41,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "smelting",
+    categories = {"smelting"},
     name = "molten-cobalt",
     subgroup = "cobalt",
     results = {
@@ -60,7 +60,7 @@ if mods["space-exploration"] then
   {
     type = "recipe",
     name = "cobalt-ingot",
-    category = "casting",
+    categories = {"casting"},
     results = {{type="item", name="cobalt-ingot", amount=1}},
     energy_required = 18.75,
     ingredients = {
@@ -72,7 +72,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "crafting",
+    categories = {"crafting"},
     name = "cobalt-ingot-to-plate",
 
     icons = {
