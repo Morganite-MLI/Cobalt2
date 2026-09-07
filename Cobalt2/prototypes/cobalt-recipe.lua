@@ -77,7 +77,7 @@ data:extend({
   {
     type = "recipe",
     name = "cobalt-plate",
-    category = "smelting",
+    categories = {"smelting"},
     order = "a[cobalt-plate]",
     icons = (mods["Krastorio2"] and
         {
@@ -95,7 +95,7 @@ data:extend({
   {
     type = "recipe",
     name = "cobalt-carbide",
-    category = founding_category,
+    categories = {founding_category},
     order = "d[cobalt-carbide]",
     enabled = false,
     energy_required = 4,
@@ -105,7 +105,7 @@ data:extend({
   {
     type = "recipe",
     name = "high-power-cobalt-magnet",
-    category = "crafting",
+    categories = {"crafting"},
     order = "h[high-power-cobalt-magnet]",
     enabled = false,
     energy_required = 5,
@@ -115,7 +115,7 @@ data:extend({
   {
     type = "recipe",
     name = "cobalt-electromagnet",
-    category = "crafting",
+    categories = {"crafting"},
     order = "c[cobalt-electromagnet]",
     enabled = false,
     energy_required = 4,
@@ -144,7 +144,7 @@ if mods["Chromium2"] then
     {
       type = "recipe",
       name = "co-cr-alloy",
-      category = founding_category,
+      categories = {founding_category},
       order = "c[co-cr-alloy]",
       enabled = false,
       energy_required = 20,
@@ -165,14 +165,14 @@ if mods["space-exploration"] then
           { icon = "__space-exploration-graphics__/graphics/icons/data-storage-substrate.png", icon_size = 64},
           { icon = "__Cobalt2__/graphics/icons/cobalt-plate.png", icon_size = 64, scale=0.3},
         },
-      category = "crafting",
+      categories = {"crafting"},
       group = "science",
       subgroup = "data-generic",
       order = "z-01",
       enabled = false,
       energy_required = 10,
       ingredients = {{type="item", name=mods["Krastorio2"] and "kr-glass" or "glass", amount=2},{type="item", name=mods["Krastorio2"] and "kr-silicon" or "silicon", amount=2},{type="item", name="cobalt-plate", amount=4}},
-      results = {{type="item", name="se-data-storage-substrate", amount=1}, {type="item", name="se-scrap", amount=1, probability=0.5}},
+      results = {{type="item", name="se-data-storage-substrate", amount=1}, {type="item", name="se-scrap", amount=1, independent_probability=0.5}},
     },
     {
       type = "recipe",
@@ -181,7 +181,7 @@ if mods["space-exploration"] then
           { icon = "__space-exploration-graphics__/graphics/icons/aeroframe-pole.png", icon_size = 64},
           { icon = "__Cobalt2__/graphics/icons/co-cr-alloy.png", icon_size = 64, scale=0.3, shift= {-8, -8}},
         },
-      category = "crafting",
+      categories = {"crafting"},
       group = "intermediate-products",
       subgroup = "specialist-assembling",
       order = "z-05",

@@ -5,7 +5,7 @@ util.set_main_product("copper-plate", "copper-plate")
 if mods["Krastorio2"] then
     util.add_product("copper-plate", {type="item", name="cobaltite-ore", amount=1})
 else
-    util.add_product("copper-plate", {type="item", name="cobaltite-ore", amount=1, probability=0.2})
+    util.add_product("copper-plate", {type="item", name="cobaltite-ore", amount=1, independent_probability=0.2})
 end
 
 -- Mod changes
@@ -21,7 +21,7 @@ if mods["IfNickel-Updated"] then
     if mods["Krastorio2"] then
         util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1})
     else
-        util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1, probability=0.2})
+        util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1, independent_probability=0.2})
     end
 end
 
@@ -52,7 +52,7 @@ if mods["Krastorio2"] then
 end
 
 if mods["space-exploration"] then
-    util.add_product(mods["space-exploration"] and "se-scrap-hard-recycling", {type="item", name="cobaltite-ore", amount=1, probability=0.05})
+    util.add_product(mods["space-exploration"] and "se-scrap-hard-recycling", {type="item", name="cobaltite-ore", amount=1, independent_probability=0.05})
 
     util.remove_ingredient("se-space-plasma-generator", "nickel-electromagnet")
     util.add_ingredient("se-space-plasma-generator", "cobalt-electromagnet", 100)
@@ -78,13 +78,13 @@ if mods["space-exploration"] then
 
     util.add_ingredient("se-electromagnetic-field-data", "cobalt-electromagnet", 1)
     util.set_ingredient("se-electromagnetic-field-data", "se-empty-data", 2)
-    util.add_product("se-electromagnetic-field-data", {type="item", name="cobalt-electromagnet", amount=1, probability=0.25})
+    util.add_product("se-electromagnetic-field-data", {type="item", name="cobalt-electromagnet", amount=1, independent_probability=0.25})
     util.set_product_amount("se-electromagnetic-field-data", "se-junk-data", 2)
     util.set_product_amount("se-electromagnetic-field-data", "se-electromagnetic-field-data", 2)
 
     util.add_ingredient("se-quantum-phenomenon-data", "high-power-cobalt-magnet", 1)
     util.set_ingredient("se-quantum-phenomenon-data", "se-empty-data", 2)
-    util.add_product("se-quantum-phenomenon-data", {type="item", name="high-power-cobalt-magnet", amount=1, probability=0.50})
+    util.add_product("se-quantum-phenomenon-data", {type="item", name="high-power-cobalt-magnet", amount=1, independent_probability=0.50})
     util.set_product_amount("se-quantum-phenomenon-data", "se-junk-data", 2)
     util.set_product_amount("se-quantum-phenomenon-data", "se-quantum-phenomenon-data", 2)
 
