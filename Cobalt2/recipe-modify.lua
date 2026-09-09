@@ -21,7 +21,7 @@ if mods["IfNickel-Updated"] then
     if mods["Krastorio2"] then
         util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1})
     else
-        util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1, probability=0.2})
+        util.add_product("nickel-plate", {type="item", name="cobaltite-ore", amount=1, independent_probability=0.2})
     end
 end
 
